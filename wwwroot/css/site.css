@@ -9,3 +9,8 @@ header, footer {
 main {
     padding-bottom: 80px;
 }
+
+.nav-link.active {
+    font-weight: bold;
+    border-bottom: 2px solid #ffffff;
+}
