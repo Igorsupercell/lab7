@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../lab7_1.DAL/lab7_1.DAL.csproj" Id="c075a793-e0c2-4988-9cfe-536686a0291b" />
   <Project Path="lab7_1.csproj" />
 </Solution>
